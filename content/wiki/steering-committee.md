@@ -92,7 +92,7 @@ The sponsor posts the result, with names if it came to a count.
 
 | Date | Decision | Result | Owner | Thread |
 |---|---|---|---|---|
-| 7 Dec 2026 | Reset the steering committee as described on this page (six-month trial) | Passed: 9 yes, 0 no, no objections | Ryan Schultz (theoryshaw) | [Discussion 3845](https://community.osarch.org/discussion/3845/proposal-resetting-the-osarch-steering-committee-and-a-first-decision-to-make-with-it) |
+| 7 Dec 2026 | Reset the steering committee as described on this page (six-month trial) | Passed: 10 yes, 0 no, no objections | Ryan Schultz (theoryshaw) | [Discussion 3845](https://community.osarch.org/discussion/3845/proposal-resetting-the-osarch-steering-committee-and-a-first-decision-to-make-with-it) |
 | 7 Dec 2026 | Paid hourly trial for shitobu's Bonsai structural work: $20/hr, capped at $400, then assess | Passed: 12 yes, 0 no, no objections | Bruno Postle (brunopostle) | [Motion](https://community.osarch.org/discussion/comment/30933/#Comment_30933) |
 
 ### Votes on the first two decisions
